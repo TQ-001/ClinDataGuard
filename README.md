@@ -1,6 +1,6 @@
 # ClinDataGuard
 
-> A local, deterministic, schema-aware clinical data quality auditing tool.
+> A local, deterministic, schema-aware clinical data quality auditing tool. An experimental utility built for personal testing and local validation. Not intended for production.
 
 Clinical research datasets arrive from multiple sites, instruments, and analysts.
 Column names differ (`fev1_pp`, `fev1%pred`, `percent_predicted_fev1`), required
